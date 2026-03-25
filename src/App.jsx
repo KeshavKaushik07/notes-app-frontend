@@ -3,11 +3,13 @@ import NavBar from './components/NavBar'
 import Home from './components/Home'
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Settings from './components/Settings';
+import { AuthProvider } from "./contaxt/UserContext";
 
 const App = () => {
 
   return (
     <>
+    <AuthProvider>
       <BrowserRouter>
        
       <Routes>
@@ -16,6 +18,7 @@ const App = () => {
         <Route/>
       </Routes>
       </BrowserRouter>
+      </AuthProvider>
     </>
   )
 }
