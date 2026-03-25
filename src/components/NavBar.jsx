@@ -1,8 +1,10 @@
 import React, { useState } from 'react'
 import { NavLink } from 'react-router-dom'
+import Login from './Login';
 
 const NavBar = ({ Element }) => {
     const [isLogin,setIsLogin] = useState(false);
+    const Api = "http://localhost:8080/Notes/api/";
     return (
         <>
             {/* Added h-screen and overflow-hidden to lock the main window */}
@@ -54,8 +56,8 @@ const NavBar = ({ Element }) => {
                     </div>
                 </div>
             </div> : <>
-            <h1>
-                please login </h1></>}
+            <Login setIsLogin={setIsLogin} Api={Api}/>
+            </>}
         </>
     )
 }

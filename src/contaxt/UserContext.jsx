@@ -7,7 +7,7 @@ export const AuthProvider = ({children}) => {
     const [token,setToken] = useState("");
 
     return (
-        <AuthContaxt.Provider value={{userData,token}}>
+        <AuthContaxt.Provider value={{userData,setUserData,token,setToken}}>
             {children}
         </AuthContaxt.Provider>
     )
