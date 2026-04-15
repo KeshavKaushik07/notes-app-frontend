@@ -2,7 +2,7 @@ import React, { useState } from 'react'
 import { NavLink } from 'react-router-dom'
 import Login from './Login';
 
-const NavBar = ({ Element }) => {
+const NavBar = React.memo(({ Element }) => {
     const [isLogin,setIsLogin] = useState(false);
     const Api = "http://localhost:8080/Notes/api/";
     return (
@@ -60,6 +60,6 @@ const NavBar = ({ Element }) => {
             </>}
         </>
     )
-}
+})
 
 export default NavBar

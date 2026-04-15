@@ -1,6 +1,6 @@
 import React from 'react'
 
-const Home = () => {
+const Home = React.memo(() => {
   return (
     <>
     {/* no notes found div */}
@@ -12,6 +12,6 @@ const Home = () => {
        </div>
     </>
   )
-}
+});
 
 export default Home
